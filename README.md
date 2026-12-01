@@ -5,7 +5,7 @@ A simple Library Management System developed using Core Java.
 
 ## GitHub Repository
 
-[Project Source Code: https://github.com/Gnanadeep1020/library-management-system]
+[Project Source Code: https://github.com/Gnanadeep1020/library-management-system
 
 
 ## Features
